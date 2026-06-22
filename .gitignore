@@ -1,0 +1,6 @@
+.vscode
+.venv
+.terraform
+.terraform.lock.hcl
+AzuriteConfig
+__azurite_db_table__.json
